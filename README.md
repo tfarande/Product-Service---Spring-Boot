@@ -1,4 +1,4 @@
-# 🛒 Product Service – Spring Boot Microservice
+# 🛒 Product Service – Spring Boot 
 
 A **production-ready Product Management microservice** built using **Spring Boot 3**, **Java 21**, **MySQL**, **Spring Security (JWT)**, and **Swagger/OpenAPI**.
 
